@@ -1,0 +1,2157 @@
+<?xml version="1.0" ?>
+<ns0:PublicationDelivery xmlns:ns0="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="ntx:1.1" xsi:schemaLocation="http://www.netex.org.uk/netex ../../xsd/netex-nl-geen-constraints.xsd">
+    <ns0:PublicationTimestamp>2025-11-14T15:09:14Z</ns0:PublicationTimestamp>
+    <ns0:ParticipantRef>HTM</ns0:ParticipantRef>
+    <ns0:Description>HTM tram voertuigen export - Gemigreerd naar NeTEx 9.3.0</ns0:Description>
+    <ns0:dataObjects>
+        <ns0:CompositeFrame id="NL:HTM:CompositeFrame:VehicleExport-Tram" version="20250114">
+            <ns0:TypeOfFrameRef ref="NL:BISON:TypeOfFrame:NL_VEHICLES" version="9.3.0"/>
+            <ns0:FrameDefaults>
+                <ns0:DefaultCodespaceRef ref="NL:BISON:Codespace:HTM"/>
+                <ns0:DefaultDataSourceRef version="20250114" ref="NL:HTM:DataSource:HTM"/>
+                <ns0:DefaultSystemOfUnits>SiMetres</ns0:DefaultSystemOfUnits>
+            </ns0:FrameDefaults>
+            <ns0:frames>
+                <ns0:ResourceFrame id="NL:HTM:ResourceFrame:Tram" version="20250114">
+                    <ns0:TypeOfFrameRef version="9.3.0" ref="NL:BISON:TypeOfFrame:NL_VEH_RESOURCE"/>
+                    <ns0:dataSources>
+                        <ns0:DataSource id="NL:HTM:DataSource:HTM" version="20250114" modification="new">
+                            <ns0:Name>HTM</ns0:Name>
+                            <ns0:ShortName>HTM</ns0:ShortName>
+                            <ns0:Email>datalab@htm.nl</ns0:Email>
+                        </ns0:DataSource>
+                    </ns0:dataSources>
+                    <ns0:responsibilitySets>
+                        <ns0:ResponsibilitySet id="NL:HTM:ResponsibilitySet:HGL-R" version="20250114">
+                            <ns0:Name>Concessie HTM Rail (HGL-R)</ns0:Name>
+                            <ns0:roles>
+                                <ns0:ResponsibilityRoleAssignment id="NL:HTM:responsibilityRoleAssignment:HGL-R" version="20250114">
+                                    <ns0:StakeholderRoleType>entityLegalOwnership</ns0:StakeholderRoleType>
+                                    <ns0:ResponsibleAreaRef nameOfRefClass="TransportAdministrativeZone" version="any" ref="NL:DOVA:TransportAdministrativeZone:HGL-R"/>
+                                </ns0:ResponsibilityRoleAssignment>
+                            </ns0:roles>
+                        </ns0:ResponsibilitySet>
+                    </ns0:responsibilitySets>
+                    <ns0:organisations>
+                        <ns0:Operator id="NL:HTM:Operator:HTM" version="20250114">
+                            <ns0:Name>HTM Personenvervoer NV</ns0:Name>
+                            <ns0:ShortName>HTM</ns0:ShortName>
+                        </ns0:Operator>
+                    </ns0:organisations>
+                    <ns0:vehicleTypes>
+                        <ns0:VehicleType id="NL:HTM:VehicleType:Avenio-M" version="20250114">
+                            <ns0:Name>Avenio-M</ns0:Name>
+                            <ns0:Description>Siemens Avenio M Tram</ns0:Description>
+                            <ns0:FuelType>electricity</ns0:FuelType>
+                            <ns0:TransportMode>tram</ns0:TransportMode>
+                            <ns0:capacities>
+                                <ns0:PassengerCapacity id="NL:HTM:PassengerCapacity:Avenio-M" version="20250114">
+                                    <ns0:FareClass>any</ns0:FareClass>
+                                    <ns0:TotalCapacity>238</ns0:TotalCapacity>
+                                    <ns0:SeatingCapacity>70</ns0:SeatingCapacity>
+                                    <ns0:StandingCapacity>168</ns0:StandingCapacity>
+                                    <ns0:SpecialPlaceCapacity>6</ns0:SpecialPlaceCapacity>
+                                    <ns0:PushchairCapacity>8</ns0:PushchairCapacity>
+                                    <ns0:WheelchairPlaceCapacity>2</ns0:WheelchairPlaceCapacity>
+                                </ns0:PassengerCapacity>
+                            </ns0:capacities>
+                            <ns0:LowFloor>true</ns0:LowFloor>
+                            <ns0:HasLiftOrRamp>false</ns0:HasLiftOrRamp>
+                            <ns0:Length>35.0</ns0:Length>
+                            <ns0:facilities>
+                                <ns0:ServiceFacilitySet id="NL:HTM:ServiceFacilitySet:Avenio-M" version="20250114">
+                                    <ns0:MobilityFacilityList>lowFloor stepFreeAccess suitableForWheelchairs</ns0:MobilityFacilityList>
+                                    <ns0:VehicleAccessFacilityList>manualRamp</ns0:VehicleAccessFacilityList>
+                                </ns0:ServiceFacilitySet>
+                            </ns0:facilities>
+                        </ns0:VehicleType>
+                        <ns0:VehicleType id="NL:HTM:VehicleType:Citadis-302" version="20250114">
+                            <ns0:Name>Citadis-302</ns0:Name>
+                            <ns0:Description>Alstom Citadis 302 Tram</ns0:Description>
+                            <ns0:FuelType>electricity</ns0:FuelType>
+                            <ns0:TransportMode>tram</ns0:TransportMode>
+                            <ns0:capacities>
+                                <ns0:PassengerCapacity id="NL:HTM:PassengerCapacity:Citadis-302" version="20250114">
+                                    <ns0:FareClass>any</ns0:FareClass>
+                                    <ns0:TotalCapacity>214</ns0:TotalCapacity>
+                                    <ns0:SeatingCapacity>84</ns0:SeatingCapacity>
+                                    <ns0:StandingCapacity>130</ns0:StandingCapacity>
+                                    <ns0:SpecialPlaceCapacity>4</ns0:SpecialPlaceCapacity>
+                                    <ns0:PushchairCapacity>2</ns0:PushchairCapacity>
+                                    <ns0:WheelchairPlaceCapacity>4</ns0:WheelchairPlaceCapacity>
+                                </ns0:PassengerCapacity>
+                            </ns0:capacities>
+                            <ns0:LowFloor>true</ns0:LowFloor>
+                            <ns0:HasLiftOrRamp>false</ns0:HasLiftOrRamp>
+                            <ns0:Length>37.0</ns0:Length>
+                            <ns0:facilities>
+                                <ns0:ServiceFacilitySet id="NL:HTM:ServiceFacilitySet:Citadis-302" version="20250114">
+                                    <ns0:MobilityFacilityList>lowFloor stepFreeAccess suitableForWheelchairs</ns0:MobilityFacilityList>
+                                    <ns0:VehicleAccessFacilityList>manualRamp</ns0:VehicleAccessFacilityList>
+                                </ns0:ServiceFacilitySet>
+                            </ns0:facilities>
+                        </ns0:VehicleType>
+                        <ns0:VehicleType id="NL:HTM:VehicleType:GTL-8" version="20250114">
+                            <ns0:Name>GTL-8</ns0:Name>
+                            <ns0:Description>HTM GTL-8 Gelede Tram</ns0:Description>
+                            <ns0:FuelType>electricity</ns0:FuelType>
+                            <ns0:TransportMode>tram</ns0:TransportMode>
+                            <ns0:capacities>
+                                <ns0:PassengerCapacity id="NL:HTM:PassengerCapacity:GTL-8" version="20250114">
+                                    <ns0:FareClass>any</ns0:FareClass>
+                                    <ns0:TotalCapacity>189</ns0:TotalCapacity>
+                                    <ns0:SeatingCapacity>71</ns0:SeatingCapacity>
+                                    <ns0:StandingCapacity>118</ns0:StandingCapacity>
+                                    <ns0:SpecialPlaceCapacity>4</ns0:SpecialPlaceCapacity>
+                                    <ns0:PushchairCapacity>2</ns0:PushchairCapacity>
+                                    <ns0:WheelchairPlaceCapacity>2</ns0:WheelchairPlaceCapacity>
+                                </ns0:PassengerCapacity>
+                            </ns0:capacities>
+                            <ns0:LowFloor>true</ns0:LowFloor>
+                            <ns0:HasLiftOrRamp>false</ns0:HasLiftOrRamp>
+                            <ns0:Length>29.0</ns0:Length>
+                            <ns0:facilities>
+                                <ns0:ServiceFacilitySet id="NL:HTM:ServiceFacilitySet:GTL-8" version="20250114">
+                                    <ns0:MobilityFacilityList>lowFloor stepFreeAccess suitableForWheelchairs</ns0:MobilityFacilityList>
+                                    <ns0:VehicleAccessFacilityList>manualRamp</ns0:VehicleAccessFacilityList>
+                                </ns0:ServiceFacilitySet>
+                            </ns0:facilities>
+                        </ns0:VehicleType>
+                    </ns0:vehicleTypes>
+                    <ns0:vehicles>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3045" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3045</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3045</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3045</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3050" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3050</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3050</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3050</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3052" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3052</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3052</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3052</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3065" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3065</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3065</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3065</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3071" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3071</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3071</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3071</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3072" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3072</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3072</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3072</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3073" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3073</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3073</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3073</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3074" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3074</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3074</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3074</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3080" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3080</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3080</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3080</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3086" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3086</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3086</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3086</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3089" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3089</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3089</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3089</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3090" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3090</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3090</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3090</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3092" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3092</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3092</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3092</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3093" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3093</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3093</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3093</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3095" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3095</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3095</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3095</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3098" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3098</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3098</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3098</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3101" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3101</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3101</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3101</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3102" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3102</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3102</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3102</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3103" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3103</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3103</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3103</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3104" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3104</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3104</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3104</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3105" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3105</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3105</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3105</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3106" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3106</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3106</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3106</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3107" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3107</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3107</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3107</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3108" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3108</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3108</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3108</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3109" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3109</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3109</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3109</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3110" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3110</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3110</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3110</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3111" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3111</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3111</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3111</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3112" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3112</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3112</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3112</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3113" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3113</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3113</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3113</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3114" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3114</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3114</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3114</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3115" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3115</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3115</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3115</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3116" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3116</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3116</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3116</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3117" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3117</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3117</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3117</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3118" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3118</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3118</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3118</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3119" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3119</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3119</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3119</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3120" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3120</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3120</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3120</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3121" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3121</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3121</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3121</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3122" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3122</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3122</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3122</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3123" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3123</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3123</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3123</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3124" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3124</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3124</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3124</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3125" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3125</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3125</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3125</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3126" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3126</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3126</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3126</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3127" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3127</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3127</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3127</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3128" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3128</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3128</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3128</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3130" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3130</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3130</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3130</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3131" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3131</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3131</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3131</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3132" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3132</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3132</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3132</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3133" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3133</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3133</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3133</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3134" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3134</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3134</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3134</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3135" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3135</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3135</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3135</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3136" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3136</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3136</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3136</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3137" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3137</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3137</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3137</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3138" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3138</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3138</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3138</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3139" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3139</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3139</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3139</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3140" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3140</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3140</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3140</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3141" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3141</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3141</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3141</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3142" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3142</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3142</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3142</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3143" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3143</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3143</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3143</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3144" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3144</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3144</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3144</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3145" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3145</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3145</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3145</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3146" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3146</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3146</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3146</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:3147" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-3147</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>3147</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:GTL-8" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">3147</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4001" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4001</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4001</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4001</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4002" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4002</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4002</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4002</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4003" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4003</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4003</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4003</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4004" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4004</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4004</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4004</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4005" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4005</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4005</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4005</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4006" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4006</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4006</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4006</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4007" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4007</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4007</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4007</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4008" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4008</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4008</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4008</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4009" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4009</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4009</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4009</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4010" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4010</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4010</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4010</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4011" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4011</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4011</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4011</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4012" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4012</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4012</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4012</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4013" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4013</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4013</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4013</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4014" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4014</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4014</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4014</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4016" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4016</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4016</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4016</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4017" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4017</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4017</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4017</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4018" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4018</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4018</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4018</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4019" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4019</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4019</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4019</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4020" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4020</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4020</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4020</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4021" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4021</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4021</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4021</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4022" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4022</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4022</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4022</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4023" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4023</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4023</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4023</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4024" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4024</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4024</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4024</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4025" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4025</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4025</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4025</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4026" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4026</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4026</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4026</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4027" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4027</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4027</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4027</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4028" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4028</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4028</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4028</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4029" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4029</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4029</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4029</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4030" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4030</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4030</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4030</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4031" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4031</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4031</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4031</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4032" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4032</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4032</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4032</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4033" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4033</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4033</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4033</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4034" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4034</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4034</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4034</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4035" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4035</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4035</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4035</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4036" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4036</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4036</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4036</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4037" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4037</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4037</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4037</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4038" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4038</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4038</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4038</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4039" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4039</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4039</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4039</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4040" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4040</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4040</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4040</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4041" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4041</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4041</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4041</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4042" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4042</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4042</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4042</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4043" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4043</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4043</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4043</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4044" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4044</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4044</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4044</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4045" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4045</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4045</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4045</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4046" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4046</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4046</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4046</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4047" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4047</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4047</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4047</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4048" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4048</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4048</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4048</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4049" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4049</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4049</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4049</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4050" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4050</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4050</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4050</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4051" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4051</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4051</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4051</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4052" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4052</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4052</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4052</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4053" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4053</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4053</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4053</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4054" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4054</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4054</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4054</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4055" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4055</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4055</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4055</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4056" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4056</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4056</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4056</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4057" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4057</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4057</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4057</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4058" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4058</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4058</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4058</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4059" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4059</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4059</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4059</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4060" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4060</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4060</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4060</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4061" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4061</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4061</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4061</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4062" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4062</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4062</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4062</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4063" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4063</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4063</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4063</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4064" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4064</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4064</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4064</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4065" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4065</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4065</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4065</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4066" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4066</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4066</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4066</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4067" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4067</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4067</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4067</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4068" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4068</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4068</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4068</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4069" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4069</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4069</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4069</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4070" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4070</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4070</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4070</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4071" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4071</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4071</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4071</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:4072" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-4072</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>4072</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Citadis-302" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">4072</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5001" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5001</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5001</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5001</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5002" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5002</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5002</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5002</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5003" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5003</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5003</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5003</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5004" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5004</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5004</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5004</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5005" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5005</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5005</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5005</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5006" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5006</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5006</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5006</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5007" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5007</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5007</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5007</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5008" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5008</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5008</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5008</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5009" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5009</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5009</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5009</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5010" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5010</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5010</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5010</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5011" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5011</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5011</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5011</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5012" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5012</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5012</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5012</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5013" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5013</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5013</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5013</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5014" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5014</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5014</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5014</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5015" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5015</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5015</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5015</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5016" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5016</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5016</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5016</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5017" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5017</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5017</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5017</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5018" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5018</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5018</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5018</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5019" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5019</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5019</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5019</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5020" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5020</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5020</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5020</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5021" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5021</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5021</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5021</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5022" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5022</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5022</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5022</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5023" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5023</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5023</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5023</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5024" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5024</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5024</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5024</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5025" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5025</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5025</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5025</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5026" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5026</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5026</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5026</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5027" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5027</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5027</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5027</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5028" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5028</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5028</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5028</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5029" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5029</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5029</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5029</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5030" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5030</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5030</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5030</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5031" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5031</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5031</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5031</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5032" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5032</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5032</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5032</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5033" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5033</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5033</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5033</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5034" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5034</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5034</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5034</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5035" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5035</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5035</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5035</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5036" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5036</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5036</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5036</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5037" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5037</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5037</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5037</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5038" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5038</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5038</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5038</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5039" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5039</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5039</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5039</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5040" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5040</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5040</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5040</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5041" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5041</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5041</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5041</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5042" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5042</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5042</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5042</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5043" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5043</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5043</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5043</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5044" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5044</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5044</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5044</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5045" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5045</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5045</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5045</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5046" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5046</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5046</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5046</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5047" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5047</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5047</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5047</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5048" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5048</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5048</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5048</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5049" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5049</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5049</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5049</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5050" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5050</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5050</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5050</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5051" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5051</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5051</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5051</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5052" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5052</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5052</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5052</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5053" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5053</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5053</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5053</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5054" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5054</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5054</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5054</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5055" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5055</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5055</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5055</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5056" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5056</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5056</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5056</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5057" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5057</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5057</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5057</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5058" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5058</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5058</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5058</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5059" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5059</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5059</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5059</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5060" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5060</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5060</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5060</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5061" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5061</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5061</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5061</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5062" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5062</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5062</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5062</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5063" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5063</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5063</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5063</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5064" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5064</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5064</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5064</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5065" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5065</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5065</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5065</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5066" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5066</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5066</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5066</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5067" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5067</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5067</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5067</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5068" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5068</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5068</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5068</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5069" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5069</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5069</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5069</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                        <ns0:Vehicle id="NL:HTM:Vehicle:5070" version="20250114" responsibilitySetRef="NL:HTM:ResponsibilitySet:HGL-R">
+                            <ns0:ValidBetween>
+                                <ns0:FromDate>2022-01-01T00:00:00.000Z</ns0:FromDate>
+                            </ns0:ValidBetween>
+                            <ns0:RegistrationNumber>TRM-5070</ns0:RegistrationNumber>
+                            <ns0:OperationalNumber>5070</ns0:OperationalNumber>
+                            <ns0:OperatorRef ref="NL:HTM:Operator:HTM" version="20250114"/>
+                            <ns0:VehicleTypeRef ref="NL:HTM:VehicleType:Avenio-M" version="20250114"/>
+                            <ns0:PrivateCode type="VehicleNumber">5070</ns0:PrivateCode>
+                        </ns0:Vehicle>
+                    </ns0:vehicles>
+                </ns0:ResourceFrame>
+            </ns0:frames>
+        </ns0:CompositeFrame>
+    </ns0:dataObjects>
+</ns0:PublicationDelivery>

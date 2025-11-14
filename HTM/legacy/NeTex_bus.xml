@@ -1,0 +1,1797 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="ntx:1.1">
+  <PublicationTimestamp>2022-05-18T00:00:00.00Z</PublicationTimestamp>
+  <ParticipantRef>HTM</ParticipantRef>
+  <Description>NeTEx voertuigen voor HTM Bus per 2022-05-18</Description>
+  <dataObjects>
+    <CompositeFrame version="2022-05-18" id="HTM:CompositeFrame:Bus">
+      <TypeOfFrameRef ref="BISON:TypeOfFrame:NL_VEHICLES" version="9.2.2"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="BISON:Codespace:HTM"/>
+        <DefaultDataSourceRef ref="HTM:DataSource:HTM"/>
+        <DefaultSystemOfUnits>SiMetres</DefaultSystemOfUnits>
+      </FrameDefaults>
+      <frames>
+		<GeneralFrame version="2022-05-18" id="HTM:GeneralFrame:VoertuigenBus">
+		  <TypeOfFrameRef ref="BISON:TypeOfFrame:NL_VEH_DATA" version="9.2.2"/>
+		  <members>
+
+		    <Vehicle id="HTM:Vehicle:1001" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-XH-71</RegistrationNumber>
+			  <OperationalNumber>1001</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1002" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DF-90</RegistrationNumber>
+			  <OperationalNumber>1002</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1003" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DF-89</RegistrationNumber>
+			  <OperationalNumber>1003</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1004" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DF-88</RegistrationNumber>
+			  <OperationalNumber>1004</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1005" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DF-86</RegistrationNumber>
+			  <OperationalNumber>1005</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1006" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-84</RegistrationNumber>
+			  <OperationalNumber>1006</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1007" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-85</RegistrationNumber>
+			  <OperationalNumber>1007</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1008" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-50</RegistrationNumber>
+			  <OperationalNumber>1008</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1009" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-86</RegistrationNumber>
+			  <OperationalNumber>1009</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1010" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-87</RegistrationNumber>
+			  <OperationalNumber>1010</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1011" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-88</RegistrationNumber>
+			  <OperationalNumber>1011</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1012" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-89</RegistrationNumber>
+			  <OperationalNumber>1012</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1013" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-90</RegistrationNumber>
+			  <OperationalNumber>1013</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1014" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-91</RegistrationNumber>
+			  <OperationalNumber>1014</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1015" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-51</RegistrationNumber>
+			  <OperationalNumber>1015</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1016" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-92</RegistrationNumber>
+			  <OperationalNumber>1016</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1017" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-93</RegistrationNumber>
+			  <OperationalNumber>1017</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1018" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DP-83</RegistrationNumber>
+			  <OperationalNumber>1018</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1019" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-52</RegistrationNumber>
+			  <OperationalNumber>1019</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1020" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-53</RegistrationNumber>
+			  <OperationalNumber>1020</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1021" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-54</RegistrationNumber>
+			  <OperationalNumber>1021</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1022" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-55</RegistrationNumber>
+			  <OperationalNumber>1022</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1023" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-56</RegistrationNumber>
+			  <OperationalNumber>1023</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1024" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-57</RegistrationNumber>
+			  <OperationalNumber>1024</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1025" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-58</RegistrationNumber>
+			  <OperationalNumber>1025</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1026" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-59</RegistrationNumber>
+			  <OperationalNumber>1026</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1027" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-60</RegistrationNumber>
+			  <OperationalNumber>1027</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1028" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-61</RegistrationNumber>
+			  <OperationalNumber>1028</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1029" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-62</RegistrationNumber>
+			  <OperationalNumber>1029</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1030" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-63</RegistrationNumber>
+			  <OperationalNumber>1030</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1031" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DV-64</RegistrationNumber>
+			  <OperationalNumber>1031</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1032" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-24</RegistrationNumber>
+			  <OperationalNumber>1032</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1033" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-25</RegistrationNumber>
+			  <OperationalNumber>1033</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1034" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-26</RegistrationNumber>
+			  <OperationalNumber>1034</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1035" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-27</RegistrationNumber>
+			  <OperationalNumber>1035</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1036" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-28</RegistrationNumber>
+			  <OperationalNumber>1036</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1037" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-29</RegistrationNumber>
+			  <OperationalNumber>1037</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1038" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-30</RegistrationNumber>
+			  <OperationalNumber>1038</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1039" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-31</RegistrationNumber>
+			  <OperationalNumber>1039</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1040" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-32</RegistrationNumber>
+			  <OperationalNumber>1040</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1041" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-33</RegistrationNumber>
+			  <OperationalNumber>1041</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1042" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-34</RegistrationNumber>
+			  <OperationalNumber>1042</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1043" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-35</RegistrationNumber>
+			  <OperationalNumber>1043</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1044" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-36</RegistrationNumber>
+			  <OperationalNumber>1044</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1045" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-DX-37</RegistrationNumber>
+			  <OperationalNumber>1045</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1046" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-26</RegistrationNumber>
+			  <OperationalNumber>1046</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1047" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-27</RegistrationNumber>
+			  <OperationalNumber>1047</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1048" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-28</RegistrationNumber>
+			  <OperationalNumber>1048</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1049" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-29</RegistrationNumber>
+			  <OperationalNumber>1049</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1050" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-30</RegistrationNumber>
+			  <OperationalNumber>1050</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1051" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-31</RegistrationNumber>
+			  <OperationalNumber>1051</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1052" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-32</RegistrationNumber>
+			  <OperationalNumber>1052</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1053" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-33</RegistrationNumber>
+			  <OperationalNumber>1053</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1054" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-34</RegistrationNumber>
+			  <OperationalNumber>1054</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1055" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-35</RegistrationNumber>
+			  <OperationalNumber>1055</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1056" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-36</RegistrationNumber>
+			  <OperationalNumber>1056</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1057" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-65</RegistrationNumber>
+			  <OperationalNumber>1057</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1058" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-66</RegistrationNumber>
+			  <OperationalNumber>1058</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1059" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-67</RegistrationNumber>
+			  <OperationalNumber>1059</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1060" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-68</RegistrationNumber>
+			  <OperationalNumber>1060</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1061" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-69</RegistrationNumber>
+			  <OperationalNumber>1061</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1062" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-70</RegistrationNumber>
+			  <OperationalNumber>1062</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1063" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-71</RegistrationNumber>
+			  <OperationalNumber>1063</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1064" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-74</RegistrationNumber>
+			  <OperationalNumber>1064</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1065" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-75</RegistrationNumber>
+			  <OperationalNumber>1065</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1066" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-76</RegistrationNumber>
+			  <OperationalNumber>1066</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1067" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-78</RegistrationNumber>
+			  <OperationalNumber>1067</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1068" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-79</RegistrationNumber>
+			  <OperationalNumber>1068</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1069" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-80</RegistrationNumber>
+			  <OperationalNumber>1069</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1070" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FD-81</RegistrationNumber>
+			  <OperationalNumber>1070</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1071" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-26</RegistrationNumber>
+			  <OperationalNumber>1071</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1072" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-28</RegistrationNumber>
+			  <OperationalNumber>1072</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1073" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-29</RegistrationNumber>
+			  <OperationalNumber>1073</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1074" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-31</RegistrationNumber>
+			  <OperationalNumber>1074</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1075" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-32</RegistrationNumber>
+			  <OperationalNumber>1075</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1076" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-33</RegistrationNumber>
+			  <OperationalNumber>1076</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1077" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-34</RegistrationNumber>
+			  <OperationalNumber>1077</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1078" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-35</RegistrationNumber>
+			  <OperationalNumber>1078</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1079" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-36</RegistrationNumber>
+			  <OperationalNumber>1079</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1080" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-37</RegistrationNumber>
+			  <OperationalNumber>1080</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1081" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-38</RegistrationNumber>
+			  <OperationalNumber>1081</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1082" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-40</RegistrationNumber>
+			  <OperationalNumber>1082</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1083" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-41</RegistrationNumber>
+			  <OperationalNumber>1083</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1084" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-42</RegistrationNumber>
+			  <OperationalNumber>1084</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1085" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-44</RegistrationNumber>
+			  <OperationalNumber>1085</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1086" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-45</RegistrationNumber>
+			  <OperationalNumber>1086</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1087" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-46</RegistrationNumber>
+			  <OperationalNumber>1087</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1088" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-47</RegistrationNumber>
+			  <OperationalNumber>1088</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1089" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-48</RegistrationNumber>
+			  <OperationalNumber>1089</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1090" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BX-FF-49</RegistrationNumber>
+			  <OperationalNumber>1090</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1091" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-PD-90</RegistrationNumber>
+			  <OperationalNumber>1091</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1092" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-JT-42</RegistrationNumber>
+			  <OperationalNumber>1092</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1093" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LD-23</RegistrationNumber>
+			  <OperationalNumber>1093</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1094" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LD-24</RegistrationNumber>
+			  <OperationalNumber>1094</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1095" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LD-25</RegistrationNumber>
+			  <OperationalNumber>1095</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1096" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LD-26</RegistrationNumber>
+			  <OperationalNumber>1096</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1097" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LL-67</RegistrationNumber>
+			  <OperationalNumber>1097</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1098" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LL-68</RegistrationNumber>
+			  <OperationalNumber>1098</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1099" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LL-69</RegistrationNumber>
+			  <OperationalNumber>1099</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1100" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LL-70</RegistrationNumber>
+			  <OperationalNumber>1100</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1101" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LL-71</RegistrationNumber>
+			  <OperationalNumber>1101</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1102" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LL-72</RegistrationNumber>
+			  <OperationalNumber>1102</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1103" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LR-20</RegistrationNumber>
+			  <OperationalNumber>1103</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1104" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LR-21</RegistrationNumber>
+			  <OperationalNumber>1104</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1105" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LR-22</RegistrationNumber>
+			  <OperationalNumber>1105</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1106" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LR-23</RegistrationNumber>
+			  <OperationalNumber>1106</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1107" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LR-24</RegistrationNumber>
+			  <OperationalNumber>1107</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1108" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LR-25</RegistrationNumber>
+			  <OperationalNumber>1108</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1109" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-14</RegistrationNumber>
+			  <OperationalNumber>1109</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1110" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-15</RegistrationNumber>
+			  <OperationalNumber>1110</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1111" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-16</RegistrationNumber>
+			  <OperationalNumber>1111</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1112" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-17</RegistrationNumber>
+			  <OperationalNumber>1112</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1113" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-18</RegistrationNumber>
+			  <OperationalNumber>1113</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1114" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-19</RegistrationNumber>
+			  <OperationalNumber>1114</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1115" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-20</RegistrationNumber>
+			  <OperationalNumber>1115</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1117" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-22</RegistrationNumber>
+			  <OperationalNumber>1117</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1118" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-23</RegistrationNumber>
+			  <OperationalNumber>1118</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1119" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-LV-24</RegistrationNumber>
+			  <OperationalNumber>1119</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1132" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BZ-NG-79</RegistrationNumber>
+			  <OperationalNumber>1132</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1203" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZT-49</RegistrationNumber>
+			  <OperationalNumber>1203</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1204" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZT-56</RegistrationNumber>
+			  <OperationalNumber>1204</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1205" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZV-27</RegistrationNumber>
+			  <OperationalNumber>1205</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1206" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZT-71</RegistrationNumber>
+			  <OperationalNumber>1206</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1207" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZT-74</RegistrationNumber>
+			  <OperationalNumber>1207</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1208" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZT-75</RegistrationNumber>
+			  <OperationalNumber>1208</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1209" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZT-76</RegistrationNumber>
+			  <OperationalNumber>1209</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:1210" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>BV-ZV-29</RegistrationNumber>
+			  <OperationalNumber>1210</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2001" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>89-BLP-9</RegistrationNumber>
+			  <OperationalNumber>2001</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2002" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>94-BLP-9</RegistrationNumber>
+			  <OperationalNumber>2002</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2003" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>03-BLR-1</RegistrationNumber>
+			  <OperationalNumber>2003</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2004" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>12-BLR-1</RegistrationNumber>
+			  <OperationalNumber>2004</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2005" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>20-BLR-1</RegistrationNumber>
+			  <OperationalNumber>2005</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2006" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>26-BLR-1</RegistrationNumber>
+			  <OperationalNumber>2006</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2007" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>30-BLR-1</RegistrationNumber>
+			  <OperationalNumber>2007</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:2008" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-STD">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>bus</TransportMode>
+			  </Extensions>
+			  <RegistrationNumber>32-BLR-1</RegistrationNumber>
+			  <OperationalNumber>2008</OperationalNumber>
+			  <OperatorRef ref="HTM:Operator:HTM"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:$vehicle_tram.VehicleTypeRef"/>
+			</Vehicle>
+		  </members>
+		</GeneralFrame>
+		<GeneralFrame version="2022-05-18" id="HTM:GeneralFrame:StamgegevensBus">
+		  <TypeOfFrameRef ref="BISON:TypeOfFrame:NL_VEH_METADATA" version="9.2.2"/>
+		  <members>
+		    <DataSource id="HTM:DataSource:HTM">
+              <Name>Haagse Tramweg Maatschappij</Name>
+              <ShortName>HTM</ShortName>
+              <Description>Haagse Tramweg Maatschappij</Description>
+            </DataSource>
+			<ResponsibilitySet id="HTM:ResponsibilitySet:HGL-STD">
+              <Name>Bus Haaglanden Stad</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="HTM:ResponsibilityRoleAssignment:HGL-STD">
+                  <ResponsibleAreaRef ref="DOVA:TransportAdministrativeZone:HGL-STD" nameOfRefClass="TransportAdministrativeZone"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+		  </members>
+		</GeneralFrame>
+	  </frames>
+	</CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+

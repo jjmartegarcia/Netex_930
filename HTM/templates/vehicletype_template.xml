@@ -1,0 +1,30 @@
+<!-- NeTEx VehicleType Template voor HTM -->
+<VehicleType id="NL:HTM:VehicleType:{{TYPE_CODE}}" version="{{VERSION}}">
+    {{#if BRANDING}}
+    <BrandingRef ref="NL:HTM:Branding:{{BRANDING}}" version="{{VERSION}}"/>
+    {{/if}}
+    <Name>{{TYPE_CODE}}</Name>
+    <Description>{{DESCRIPTION}}</Description>
+    <TypeOfFuel>{{FUEL_TYPE}}</TypeOfFuel>
+    <TransportMode>{{TRANSPORT_MODE}}</TransportMode>
+    <capacities>
+        <PassengerCapacity id="NL:HTM:PassengerCapacity:{{TYPE_CODE}}" version="{{VERSION}}">
+            <FareClass>any</FareClass>
+            <TotalCapacity>{{TOTAL_CAPACITY}}</TotalCapacity>
+            <SeatingCapacity>{{SEATING_CAPACITY}}</SeatingCapacity>
+            <StandingCapacity>{{STANDING_CAPACITY}}</StandingCapacity>
+            <SpecialPlaceCapacity>{{SPECIAL_CAPACITY}}</SpecialPlaceCapacity>
+            <PushchairCapacity>{{PUSHCHAIR_CAPACITY}}</PushchairCapacity>
+            <WheelchairPlaceCapacity>{{WHEELCHAIR_CAPACITY}}</WheelchairPlaceCapacity>
+        </PassengerCapacity>
+    </capacities>
+    <LowFloor>{{LOW_FLOOR}}</LowFloor>
+    <HasLiftOrRamp>{{HAS_LIFT_OR_RAMP}}</HasLiftOrRamp>
+    <Length>{{LENGTH}}</Length>
+    <facilities>
+        <ServiceFacilitySet id="NL:HTM:ServiceFacilitySet:{{TYPE_CODE}}" version="{{VERSION}}">
+            <MobilityFacilityList>{{MOBILITY_FACILITIES}}</MobilityFacilityList>
+            <VehicleAccessFacilityList>{{ACCESS_FACILITIES}}</VehicleAccessFacilityList>
+        </ServiceFacilitySet>
+    </facilities>
+</VehicleType>

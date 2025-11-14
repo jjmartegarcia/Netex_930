@@ -1,0 +1,10 @@
+AssetTypeCode,ProfileSheetName,NeTExVehicleTypeID,NeTExVehicleTypeName,TransportMode,Active,Notes
+CI,Regio-Citadis,NL:HTM:VehicleType:Citadis-302,Citadis 302,tram,TRUE,Alstom Citadis 302 - Verify Length (37m seems high)
+AV,Avenio,NL:HTM:VehicleType:Avenio-M,Avenio M,tram,TRUE,Siemens Avenio M - Verify Length (35m seems high)
+GT1,GTL8-1,NL:HTM:VehicleType:GTL-8-v1,GTL-8 variant 1,tram,TRUE,Needs WheelchairPlaceCapacity
+GT2,GTL8-2,NL:HTM:VehicleType:GTL-8-v2,GTL-8 variant 2,tram,TRUE,Needs WheelchairPlaceCapacity
+MERC12,E-Citaro-12m,NL:HTM:VehicleType:E-Citaro-12m,Mercedes eCitaro 12m,bus,TRUE,PROFILE ONTBREEKT - Moet toegevoegd worden
+MERC18,E-Citaro-18m,NL:HTM:VehicleType:E-Citaro-18m,Mercedes eCitaro 18m,bus,TRUE,PROFILE ONTBREEKT - Moet toegevoegd worden
+MAN,MAN,NL:HTM:VehicleType:MAN-CNG-12m,MAN Lion's City CNG 12m,bus,TRUE,Complete - Ready for export
+VDL,VDL,NL:HTM:VehicleType:VDL-Electric-12m,VDL Citea Electric 12m,bus,TRUE,Complete - Ready for export
+TINA,TINA,NL:HTM:VehicleType:TINA,TINA Tram,tram,FALSE,Toekomstige toevoeging - User zal profile aanmaken

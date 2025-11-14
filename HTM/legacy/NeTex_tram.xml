@@ -1,0 +1,2478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="ntx:1.1">
+  <PublicationTimestamp>2022-05-18T00:00:00.00Z</PublicationTimestamp>
+  <ParticipantRef>HTM</ParticipantRef>
+  <Description>NeTEx voertuigen voor HTM Rail per 2022-05-18</Description>
+  <dataObjects>
+    <CompositeFrame version="2022-05-18" id="HTM:CompositeFrame:Rail">
+      <TypeOfFrameRef ref="BISON:TypeOfFrame:NL_VEHICLES" version="9.2.2"/>
+      <FrameDefaults>
+        <DefaultCodespaceRef ref="BISON:Codespace:HTM"/>
+        <DefaultDataSourceRef ref="HTM:DataSource:HTM"/>
+        <DefaultSystemOfUnits>SiMetres</DefaultSystemOfUnits>
+      </FrameDefaults>
+      <frames>
+		<GeneralFrame version="2022-05-18" id="HTM:GeneralFrame:VoertuigenRail">
+		  <TypeOfFrameRef ref="BISON:TypeOfFrame:NL_VEH_DATA" version="9.2.2"/>
+		  <members>
+
+		    <Vehicle id="HTM:Vehicle:3045" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3045</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3050" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3050</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3052" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3052</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3065" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3065</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3071" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3071</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3072" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3072</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3073" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3073</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3074" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3074</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3080" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3080</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3086" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3086</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3089" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3089</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3090" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3090</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3092" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3092</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3093" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3093</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3095" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3095</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3098" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3098</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3101" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3101</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3102" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3102</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3103" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3103</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3104" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3104</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3105" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3105</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3106" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3106</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3107" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3107</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3108" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3108</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3109" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3109</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3110" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3110</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3111" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3111</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3112" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3112</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3113" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3113</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3114" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3114</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3115" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3115</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3116" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3116</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3117" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3117</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3118" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3118</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3119" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3119</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3120" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3120</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3121" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3121</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3122" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3122</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3123" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3123</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3124" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3124</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3125" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3125</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3126" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3126</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3127" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3127</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3128" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3128</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3130" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3130</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3131" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3131</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3132" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3132</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3133" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3133</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3134" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3134</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3135" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3135</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3136" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3136</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3137" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3137</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3138" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3138</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3139" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3139</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3140" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3140</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3141" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3141</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3142" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3142</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3143" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3143</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3144" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3144</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3145" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3145</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3146" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3146</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:3147" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>3147</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:GTL"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4001" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4001</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4002" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4002</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4003" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4003</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4004" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4004</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4005" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4005</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4006" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4006</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4007" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4007</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4008" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4008</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4009" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4009</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4010" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4010</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4011" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4011</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4012" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4012</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4013" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4013</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4014" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4014</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4016" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4016</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4017" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4017</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4018" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4018</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4019" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4019</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4020" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4020</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4021" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4021</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4022" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4022</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4023" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4023</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4024" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4024</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4025" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4025</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4026" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4026</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4027" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4027</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4028" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4028</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4029" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4029</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4030" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4030</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4031" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4031</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4032" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4032</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4033" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4033</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4034" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4034</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4035" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4035</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4036" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4036</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4037" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4037</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4038" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4038</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4039" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4039</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4040" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4040</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4041" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4041</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4042" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4042</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4043" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4043</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4044" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4044</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4045" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4045</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4046" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4046</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4047" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4047</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4048" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4048</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4049" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4049</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4050" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4050</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4051" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4051</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4052" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4052</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4053" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4053</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4054" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4054</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4055" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4055</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4056" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4056</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4057" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4057</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4058" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4058</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4059" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4059</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4060" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4060</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4061" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4061</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4062" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4062</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4063" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4063</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4064" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4064</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4065" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4065</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4066" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4066</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4067" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4067</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4068" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4068</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4069" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4069</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4070" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4070</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4071" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4071</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:4072" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>4072</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Citadis"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5001" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5001</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5002" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5002</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5003" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5003</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5004" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5004</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5005" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5005</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5006" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5006</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5007" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5007</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5008" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5008</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5009" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5009</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5010" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5010</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5011" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5011</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5012" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5012</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5013" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5013</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5014" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5014</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5015" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5015</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5016" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5016</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5017" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5017</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5018" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5018</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5019" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5019</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5020" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5020</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5021" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5021</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5022" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5022</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5023" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5023</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5024" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5024</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5025" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5025</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5026" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5026</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5027" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5027</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5028" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5028</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5029" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5029</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5030" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5030</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5031" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5031</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5032" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5032</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5033" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5033</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5034" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5034</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5035" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5035</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5036" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5036</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5037" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5037</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5038" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5038</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5039" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5039</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5040" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5040</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5041" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5041</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5042" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5042</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5043" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5043</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5044" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5044</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5045" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5045</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5046" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5046</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5047" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5047</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5048" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5048</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5049" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5049</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5050" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5050</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5051" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5051</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5052" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5052</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5053" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5053</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5054" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5054</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5055" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5055</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5056" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5056</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5057" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5057</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5058" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5058</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5059" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5059</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5060" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5060</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5061" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5061</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5062" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5062</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5063" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5063</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5064" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5064</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5065" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5065</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5066" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5066</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5067" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5067</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5068" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5068</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5069" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5069</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+
+		    <Vehicle id="HTM:Vehicle:5070" responsibilitySetRef="HTM:ResponsibilityRoleAssignment:HGL-R">
+			  <ValidBetween>
+			    <FromDate>2021-01-01T00:00:00Z</FromDate>
+			  </ValidBetween>
+			  <Extensions>
+			    <TransportMode>tram</TransportMode>
+			  </Extensions>
+			  <OperationalNumber>5070</OperationalNumber>
+			  <OperatorRef ref="$vehicle_bus.OperatorRefRef"/>
+			  <VehicleTypeRef ref="HTM:VehicleType:Avenio"/>
+			</Vehicle>
+		  </members>
+		</GeneralFrame>
+		<GeneralFrame version="2022-05-18" id="HTM:GeneralFrame:StamgegevensRail">
+		  <TypeOfFrameRef ref="BISON:TypeOfFrame:NL_VEH_METADATA" version="9.2.2"/>
+		  <members>
+		    <DataSource id="HTM:DataSource:HTM">
+              <Name>Haagse Tramweg Maatschappij</Name>
+              <ShortName>HTM</ShortName>
+              <Description>Haagse Tramweg Maatschappij</Description>
+            </DataSource>
+			<ResponsibilitySet id="HTM:ResponsibilitySet:HGL-R">
+              <Name>Rail Haaglanden</Name>
+              <roles>
+                <ResponsibilityRoleAssignment id="HTM:ResponsibilityRoleAssignment:HGL-R">
+                  <ResponsibleAreaRef ref="DOVA:TransportAdministrativeZone:HGL-R" nameOfRefClass="TransportAdministrativeZone"/>
+                </ResponsibilityRoleAssignment>
+              </roles>
+            </ResponsibilitySet>
+		  </members>
+		</GeneralFrame>
+	  </frames>
+	</CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+
